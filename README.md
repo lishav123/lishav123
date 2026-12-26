@@ -4,7 +4,7 @@
 
 ## Hi, I’m Aish
 
-I study computer science at **Siksha ‘O’ Anusandhan University** in Bhubaneswar, India, and expect to graduate in 2027. I like building things I can try out right away, from a chatbot that explains a dashboard light to a flight game I can play on my phone.
+I study computer science at **Siksha ‘O’ Anusandhan University** in Bhubaneswar, India, and expect to graduate in 2027. I like building things I can try out right away, from a terminal command that summarizes GitHub activity to a game that tests my aim.
 
 Two questions keep me experimenting. How can I run a useful model on a phone without draining its battery? And how can I make a game character react more naturally to a player?
 
@@ -12,17 +12,13 @@ Two questions keep me experimenting. How can I run a useful model on a phone wit
 
 ## Selected work
 
-| Project | What you can try | Built with |
-| --- | --- | --- |
-| [**Jetways**](https://github.com/lishav123/Jetways) | [Fly a 10v10 match](https://aishwaraytiwary.me/Jetways/) with AI wingmen or export a jet as a 3D model. | Three.js, JavaScript |
-| [**PII Redactor**](https://github.com/lishav123/openenv-pii-redactor) | Test how accurately an agent masks sensitive information across three difficulty levels. | Python, OpenEnv |
-| [**Car Manual Assistant**](https://www.datacamp.com/datalab/w/1a3c8ee9-4f74-4552-8922-f753313a0485) | Explore a course project that retrieves passages from car manuals to answer questions about warning lights. | LangChain, Chroma |
-| [**Manager**](https://github.com/lishav123/Manager) | Track study habits, expenses, and journal entries offline. | React Native, Expo |
+| Project | What you can try |
+| --- | --- |
+| [<img width="158" src="./zombie.svg" alt="Shoot a Zombie">](https://github.com/lishav123/Shoot-a-Zombie) | [**Shoot a Zombie**](https://github.com/lishav123/Shoot-a-Zombie) · Python, Pygame<br>Track moving targets and try to beat your score. I built it to practice game logic. |
+| [<img width="158" src="./expense.svg" alt="Expense Tracker">](https://github.com/lishav123/BuildBackendSeries-Expense-Tracker) | [**Expense Tracker**](https://github.com/lishav123/BuildBackendSeries-Expense-Tracker) · Python, pandas<br>Record purchases locally, check monthly totals, and export a CSV. |
+| [<img width="158" src="./activity.svg" alt="GitHub Activity">](https://github.com/lishav123/BackendSeries-GitHub-User-Activity) | [**GitHub Activity**](https://github.com/lishav123/BackendSeries-GitHub-User-Activity) · Python, HTTPX<br>Look up public activity in your terminal. Consecutive events are grouped so a busy feed is easy to scan. |
 
-### Small tools for the terminal
-
-- [GitHub Activity](https://github.com/lishav123/BackendSeries-GitHub-User-Activity) groups consecutive public events so you can skim a developer’s recent work.
-- [Expense Tracker](https://github.com/lishav123/BuildBackendSeries-Expense-Tracker) records purchases in a local file and exports them to CSV.
+[See all projects and notebooks →](https://aishwaraytiwary.me/projects.html)
 
 ### Machine learning notebooks
 
